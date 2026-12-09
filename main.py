@@ -8,8 +8,8 @@ under 140 characters, to /output/entry.txt.
 import os
 
 LINE = (
-    "Sorry I am late, my bus driver saw his ex at the next stop and "
-    "drove us all to a diner to talk it out."
+    "Sorry I am late, the elevator stopped at every floor to let in "
+    "one person at a time, each carrying a taller plant than the last."
 )
 
 
